@@ -7,5 +7,5 @@ spec:
   selector:
     app: backend-catalog
   ports:
-    - port: 8000
-      targetPort: 8000
+    - port: 8000 #обращается nginx
+      targetPort: 8000 #на который запрос будет направлен внутри 
